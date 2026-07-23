@@ -6,7 +6,6 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
-  <link rel="stylesheet" href="responsive.css">
   <title>Business-Banking</title>
   <link rel="icon" type="image/png" href="Img/favicon.svg">
 </head>
@@ -46,8 +45,6 @@
             </li>
             <li><a class="dropdown-item" href="#"><img src="/Img/imgi_12_default.webp" alt=""
                   class="header2-img">Liberia</a>
-            </li>
-            <li><a class="dropdown-item" href="#"><img src="/Img/imgi_13_default.webp" alt="" class="header2-img"></a>
             </li>
             <li><a class="dropdown-item" href="#"><img src="/Img/imgi_6_default.webp" alt=""
                   class="header2-img">Nigeria</a>
@@ -101,6 +98,30 @@
 
     <header>
       <div class="header3">
+        <input type="checkbox" id="menu-toggle" class="menu-toggle">
+        <div class="mobile-nav-div">
+          <div class="mobile-nav-div-without-img">
+
+            <label for="menu-toggle" class="menu-button">
+
+              <span class="nav-menu-icon">
+                <img src="Img/icons8-menu-24 (1).png" class="menu-open" alt="">
+              </span>
+
+            </label>
+
+            <span class="nav-view-img">
+              <img src="Img/icons8-search-24.png" alt="">
+            </span>
+
+            <span class="nav-view-lock">
+              <img src="Img/imgi_21_default.webp" alt="">Login
+
+            </span>
+          </div>
+
+          <img src="Img/gtbank alone.png" alt="GTBank Logo" class="nav-gt-logo">
+        </div>
         <div class="header3-links">
           <a href="index.html" class="home-link">
             <svg class="home-icon">
@@ -1786,6 +1807,8 @@
 
   <section>
     <div class="business-banking-section1">
+      <div class="personal-hidden">Business</div>
+      <div class="business-image"></div>
       <div class="pbsection1a">
         <h1>Simple banking solutions for your business</h1>
         <p>Whatever your business or its size, we have what it takes to help you grow.</p>
@@ -1805,6 +1828,24 @@
         <div>Business Services</div>
         <div>International Trade</div>
         <div>Solutions By Business Type</div>
+      </div>
+    </div>
+
+    <div class="pbsection2-flex-mobile bb-hid2">
+      <div class="dropdown">
+        <button class="btn dropdown-toggle interest-toggle" type="button" data-bs-toggle="dropdown"
+          aria-expanded="false">
+          Business Accounts
+        </button>
+
+        <ul class="dropdown-menu interest-menu">
+          <li><a class="dropdown-item" href="#">Business Accounts</a></li>
+          <li><a class="dropdown-item" href="#">Corporate Cards</a></li>
+          <li><a class="dropdown-item" href="#">Loans & Advances</a></li>
+          <li><a class="dropdown-item" href="#">Business Services</a></li>
+          <li><a class="dropdown-item" href="#">International Trade</a></li>
+          <li><a class="dropdown-item" href="#">Solutions By Business Type</a></li>
+        </ul>
       </div>
     </div>
   </section>
@@ -1859,9 +1900,17 @@
         </a>
       </div>
 
+      <div class="pbsection3-hidden">
+        <a href="#">
+          <span>All Business Accounts</span>
+          <img src="Img/pointing arrow.webp" alt="" class="point">
+        </a>
+      </div>
+
       <div class="pbsection3c">
         <img src="Img/imgi_1_BizAcct.webp" alt="">
       </div>
+    </div>
   </section>
 
   <hr class="middle">
@@ -1913,6 +1962,13 @@
             </path>
           </svg>
           <span>Sole Proprietorship Utility Card</span>
+        </a>
+      </div>
+
+      <div class="pbsection3-hidden">
+        <a href="#">
+          <span>All Corperate Cards</span>
+          <img src="Img/pointing arrow.webp" alt="" class="point">
         </a>
       </div>
 
@@ -1981,6 +2037,13 @@
         </a>
       </div>
 
+      <div class="pbsection3-hidden">
+        <a href="#">
+          <span>All Loans & Advances</span>
+          <img src="Img/pointing arrow.webp" alt="" class="point">
+        </a>
+      </div>
+
       <div class="bbsection3c2">
         <img src="Img/imgi_3_business_loan.webp" alt="">
       </div>
@@ -2029,6 +2092,13 @@
         </a>
       </div>
 
+      <div class="pbsection3-hidden">
+        <a href="#">
+          <span>All Loans & Advances</span>
+          <img src="Img/pointing arrow.webp" alt="" class="point">
+        </a>
+      </div>
+
       <div class="bbsection3c3">
         <img src="Img/imgi_4_Bizservices.webp" alt="">
       </div>
@@ -2044,8 +2114,15 @@
           <span>All International Trade Services<img src="Img/pointing arrow.webp" alt="" class="point"></span>
         </a>
       </div>
-      <div>
+      <div class="pbsection3-1-img-div">
         <img src="Img/imgi_54_International_Trade.webp" alt="" class="bbsection3-1-img">
+      </div>
+
+      <div class="pbsection3-hidden wider-hiden">
+        <a href="#">
+          <span>See What Sets Us Apart</span>
+          <img src="Img/pointing arrow.webp" alt="" class="point">
+        </a>
       </div>
     </div>
   </section>
@@ -2266,45 +2343,145 @@
   </section>
 
   <hr class="line">
+  <div class="new-footer-mobile">
 
-  <footer>
-    <div class="footer1">
-      <img src="/Img/gtconnect.png" alt="" class="footer1-img">
-      <ul>
-        <li><a href="#">+234 201 448 0000</a></li>
-        <li><a href="#">+234 700 4826 66328</a></li>
-        <li><a href="#">+234 802 900 2900</a></li>
-        <li><a href="#">+234 803 900 3900</a></li>
-        <li><a href="#">+234 813 985 6000</a></li>
-        <li><a href="#">+234 201 908 0000</a></li>
-        <li><a href="#"><img src="/Img/whatsapp.svg" alt="">+234 904 000 2900</a></li>
-      </ul>
-    </div>
-  </footer>
+    <div class="accordion" id="footerAccordion">
 
-  <img src="/Img/icons8-chat-bubble-transparent.svg" alt="" class="chat-icon">
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#personal"
+            aria-expanded="false" aria-controls="personal">
+            Personal
+          </button>
+        </h2>
 
-  <footer>
-    <div class="footer2">
-      <div class="footer2a">
-        <p>© 2026 Guaranty Trust Bank Limited. RC 152321 (Licensed by the Central Bank of Nigeria). All Rights Reserved.
-        </p>
-        <ol>
-          <li><a href="#">Terms & Conditions</a></li>
-          <li><a href="#">Privacy Policy</a></li>
-          <li><a href="#">Sitemap</a></li>
-        </ol>
+        <div id="personal" class="accordion-collapse collapse" data-bs-parent="#footerAccordion">
+          <div class="accordion-body">
+            <a href="#">Savings Account</a>
+            <a href="#">Current Accounts</a>
+            <a href="#">Compare Accounts</a>
+            <a href="#">Cards</a>
+            <a href="#">Non Resident Nigerian (NRN) Service</a>
+            <a href="#">Loans</a>
+            <a href="#">Ways To Bank</a>
+            <a href="#">Private Banking</a>
+          </div>
+        </div>
       </div>
-      <div class="footer2b">
-        <ol>
-          <li><a href="#"><img src="/Img/Fb.svg" alt="Facebook"></a></li>
-          <li><a href="#"><img src="/Img/X.svg" alt="Twitter"></a></li>
-          <li><a href="#"><img src="/Img/Insta.svg" alt="Instagram"></a></li>
-          <li><a href="#"><img src="/Img/Linkedin.svg" alt="LinkedIn"></a></li>
-        </ol>
+
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#business"
+            aria-expanded="false" aria-controls="business">
+            Business
+          </button>
+        </h2>
+
+        <div id="business" class="accordion-collapse collapse" data-bs-parent="#footerAccordion">
+          <div class="accordion-body">
+            <a href="#">Business Banking</a>
+            <a href="#">Cards</a>
+            <a href="#">e-Banking Services</a>
+            <a href="#">Commercial Banking</a>
+            <a href="#">Corporate Banking</a>
+            <a href="#">Loans & Advances</a>
+            <a href="#">SME Banking</a>
+            <a href="#">HabariPay</a>
+          </div>
+        </div>
       </div>
+
+      <!-- About Us -->
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#aboutUs"
+            aria-expanded="false" aria-controls="aboutUs">
+            About Us
+          </button>
+        </h2>
+
+        <div id="aboutUs" class="accordion-collapse collapse" data-bs-parent="#footerAccordion">
+          <div class="accordion-body">
+            <a href="#">Our Company</a>
+            <a href="#">Careers</a>
+            <a href="#">Corporate Social Responsibility</a>
+            <a href="#">Investor Relations</a>
+            <a href="#">Contact Us</a>
+            <a href="#">Squad by HabariPay</a>
+            <a href="#">Guaranty Trust Fund Managers</a>
+            <a href="#">Guaranty Trust Pension Managers</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Help & Security -->
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+            data-bs-target="#helpSecurity" aria-expanded="false" aria-controls="helpSecurity">
+            Help & Security
+          </button>
+        </h2>
+
+        <div id="helpSecurity" class="accordion-collapse collapse" data-bs-parent="#footerAccordion">
+          <div class="accordion-body">
+            <a href="#">Account Reactivation</a>
+            <a href="#">Complaints & Enquiries</a>
+            <a href="#">Customer Feedback Survey</a>
+            <a href="#">Dispense Error</a>
+            <a href="#">Help Videos</a>
+            <a href="#">Self Service</a>
+            <a href="#">Security Center</a>
+            <a href="#">Whistle Blower</a>
+          </div>
+        </div>
+      </div>
+
     </div>
-  </footer>
+  </div>
+
+  <div class="pb-footer-hide">
+
+    <footer>
+      <div class="footer1">
+        <img src="/Img/gtconnect.png" alt="" class="footer1-img">
+        <ul>
+          <li><a href="#">+234 201 448 0000</a></li>
+          <li><a href="#">+234 700 4826 66328</a></li>
+          <li><a href="#">+234 802 900 2900</a></li>
+          <li><a href="#">+234 803 900 3900</a></li>
+          <li><a href="#">+234 813 985 6000</a></li>
+          <li><a href="#">+234 201 908 0000</a></li>
+          <li><a href="#"><img src="/Img/whatsapp.svg" alt="">+234 904 000 2900</a></li>
+        </ul>
+      </div>
+    </footer>
+
+    <img src="/Img/icons8-chat-bubble-transparent.svg" alt="" class="chat-icon">
+
+    <footer>
+      <div class="footer2">
+        <div class="footer2a">
+          <p>© 2026 Guaranty Trust Bank Limited. RC 152321 (Licensed by the Central Bank of Nigeria). All Rights
+            Reserved.
+          </p>
+          <ol>
+            <li><a href="#">Terms & Conditions</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Sitemap</a></li>
+          </ol>
+        </div>
+        <div class="footer2b">
+          <ol>
+            <li><a href="#"><img src="/Img/Fb.svg" alt="Facebook"></a></li>
+            <li><a href="#"><img src="/Img/X.svg" alt="Twitter"></a></li>
+            <li><a href="#"><img src="/Img/Insta.svg" alt="Instagram"></a></li>
+            <li><a href="#"><img src="/Img/Linkedin.svg" alt="LinkedIn"></a></li>
+          </ol>
+        </div>
+      </div>
+    </footer>
+  </div>
 
 
 

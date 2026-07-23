@@ -900,6 +900,14 @@
   padding-top: 60px;
 }
 
+.personal-hidden,
+.business-image,
+.personal-image,
+.pbsection2-flex-mobile,
+.new-footer-mobile {
+  display: none;
+}
+
 .pbsection1a {
   background-color: #e2e4e3d0;
   height: auto;
@@ -1040,6 +1048,14 @@
   align-items: center;
 }
 
+.pbsection3-hidden a {
+  display: none;
+}
+
+.bbsection3b-1 {
+  margin-left: 15px;
+}
+
 .pbsection3a a:hover .point,
 .bbsection3a a:hover .point,
 .bbsection3a-1 a:hover .point,
@@ -1055,7 +1071,8 @@
   margin-top: 20px;
 }
 
-.pbsection3b a {
+.pbsection3b a,
+.bbsection3b a {
   color: #db4d03;
   width: 400px;
   font-size: 14px;
@@ -2033,6 +2050,10 @@
   cursor: pointer;
 }
 
+.scam-footer-hidden {
+  display: none;
+}
+
 /* ===========================
    NAV ITEM
 =========================== */
@@ -2306,7 +2327,8 @@
 /*Display Adjustment*/
 .mobile-nav-div,
 .menu-toggle,
-.online {
+.online,
+.wider-hiden {
   display: none;
 }
 
@@ -2314,6 +2336,7 @@
 
 /*RESPONSIVENESS*/
 @media screen and (max-width: 480px) {
+
 
   /* Header 1 */
   .header1 {
@@ -2686,6 +2709,679 @@
     right: 20px;
     bottom: 97px;
   }
+
+  /*Personal Banking*/
+  /* Header 1 */
+  .header1 {
+    padding: 12px 16px;
+    line-height: 1.5;
+  }
+
+  .header1 strong {
+    display: block;
+    font-size: 15px;
+    margin-bottom: 4px;
+  }
+
+  .header1 span {
+    font-size: 12px;
+  }
+
+  .header2-container,
+  .logo {
+    display: none;
+  }
+
+  .header3 {
+    width: 100%;
+    padding: 0;
+    margin: 0;
+    position: relative;
+    align-items: center;
+  }
+
+  .double-header-container {
+    width: 100%;
+  }
+
+  .mobile-nav-div {
+    width: 100%;
+    height: 90px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+    gap: 15px;
+    box-sizing: border-box;
+    background: white;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, .1);
+  }
+
+  .mobile-nav-div-without-img {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .nav-view-img {
+    padding: 10px;
+    border-radius: 50%;
+    background: #e5e5e5;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, .15);
+  }
+
+  .nav-menu-icon {
+    margin: auto;
+    padding: 12px;
+    border-radius: 50%;
+    background: #e5e5e5;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, .15);
+  }
+
+  .nav-view-lock {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    padding: 6px 10px;
+    border-radius: 20px;
+    background: #dd4f05;
+    color: #fff;
+  }
+
+  .nav-view-lock img {
+    filter: brightness(0) invert(1);
+    padding-bottom: 5px;
+  }
+
+  .nav-gt-logo {
+    width: 60px;
+    height: 60px;
+    margin: 0;
+  }
+
+  .header3-links {
+    display: none;
+  }
+
+  .personal-banking-section1 {
+    display: flex;
+    flex-direction: column;
+    background: #fff;
+    padding: 20px 15px 0 15px;
+    height: fit-content;
+  }
+
+  .personal-hidden {
+    display: block;
+    font-size: 14px;
+    font-weight: 700;
+    color: #dd4f05;
+    margin-bottom: 15px;
+  }
+
+  .personal-image {
+    width: 100%;
+    height: 160px;
+    background-image: url("Img/imgi_53_personal-loans_1400x452.webp");
+    display: block;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    margin-bottom: -15px;
+  }
+
+  .business-image {
+    width: 100%;
+    height: 160px;
+    background-image: url(Img/imgi_53_placeholder-banner-07.webp);
+    display: block;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    margin-bottom: -15px;
+  }
+
+  .pbsection1a {
+    width: 100%;
+    margin: 0;
+    background: transparent;
+    padding-left: 15px;
+    font-size: 14px;
+  }
+
+  .pbsection1a h1 {
+    font-size: 20px;
+    line-height: 38px;
+    margin-top: -15px;
+  }
+
+  .pbsection1a p {
+    font-size: 14px;
+    line-height: 24px;
+    margin-top: -10px;
+  }
+
+  .pbsection1a a {
+    width: fit-content;
+    font-size: 10px;
+    margin-top: -10px;
+  }
+
+  .pbsection2,
+  .bbsection2-flex {
+    display: none;
+  }
+
+  .bb-hid2 {
+    margin-top: -100px;
+  }
+
+
+  .pbsection2-flex-mobile {
+    display: block;
+    background-color: #f7f9f8;
+    color: #424A52;
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 21px;
+    display: grid;
+    gap: 10px;
+    padding: 20px 15px;
+    height: fit-content;
+    align-items: flex-start;
+    justify-content: flex-start;
+  }
+
+  .pbsection2-flex-mobile h6 {
+    color: #424A52;
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 21px;
+  }
+
+  .interest-toggle {
+    width: 350px;
+    height: 40px;
+    background: white;
+    border: none;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, .15);
+    color: #424A52;
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 21px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 15px;
+  }
+
+  .interest-toggle::after {
+    display: inline-block;
+    margin-left: .5em;
+    vertical-align: .255em;
+    content: "";
+    border-top: .3em solid #424A52;
+    border-right: .3em solid transparent;
+    border-bottom: 0;
+    border-left: .3em solid transparent;
+  }
+
+  .interest-menu {
+    width: 350px;
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 21px;
+    border: none;
+    border-radius: 8px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    padding: 10px 0;
+  }
+
+  .interest-menu.show {
+    transform: translate3d(0, 0, 0) !important;
+  }
+
+  .interest-menu .dropdown-item {
+    font-size: 14px;
+    color: #424A52;
+    padding: 10px 20px;
+  }
+
+  .pbsection3c,
+  .pbsection3a a,
+  .pbsection3c1,
+  .pbsection3c2,
+  .pbsection3-1-grid a,
+  .bbsection3-1-grid a,
+  .pbsection3c3,
+  .bbsection3a a,
+  .bbsection3a-1 a,
+  .bbsection3c2,
+  .bbsection3c3 {
+    display: none;
+  }
+
+  .middle {
+    margin: 0 15px;
+    width: 330px;
+  }
+
+  .pbsection3,
+  .bbsection3 {
+    margin-left: 0;
+    padding-left: 0;
+    display: grid;
+    gap: 15px;
+    justify-content: left;
+    align-items: flex-start;
+    height: fit-content;
+  }
+
+  .pbsection3a,
+  .bbsection3a {
+    height: fit-content;
+    margin-left: 15px;
+  }
+
+  .pbsection3b,
+  .pbsection3b a,
+  .bbsection3b,
+  .bbsection3b a {
+    width: 350px;
+    padding-left: 15px;
+    padding-right: 15px;
+  }
+
+  .pbsection3-hidden a {
+    padding: 15px 10px;
+    background-color: #db4d03;
+    text-decoration: none;
+    color: white;
+    margin-left: 15px;
+    width: 210px;
+    height: 50px;
+    font-size: 14px;
+    font-weight: 600;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+  }
+
+ 
+
+  .pbsection3-1,
+  .pbsection3-2,
+  .bbsection3-2 {
+    margin-left: 0;
+    padding: 0;
+    display: grid;
+    gap: 15px;
+    justify-content: left;
+    align-items: flex-start;
+    height: fit-content;
+  }
+
+  .pbsection3-1-img,
+  .bbsection3-1-img {
+    height: 150px;
+    width: 330px;
+  }
+
+  .pbsection3-1-img-div {
+    width: fit-content;
+    margin: 0 15px;
+  }
+
+  .pbsection3-1-grid,
+  .bbsection3-1-grid,
+  .bbsection3a-1 {
+    width: 350px;
+    padding: 0 15px;
+    height: fit-content;
+  }
+
+  .pbsection3-1-grid h2,
+  .bbsection3-1-grid h2,
+  .pbsection3a h2 {
+    font-size: 22px;
+  }
+
+  .pbsection3-1-grid p,
+  .bbsection3-1-grid p,
+  .bbsection3a-1 p  {
+    height: fit-content;
+    font-size: 14px;
+  }
+
+  .wider-hiden a {
+    width: fit-content;
+    margin-bottom: 20px;
+  }
+
+  .wider-hiden,
+  .pbsection3-hidden {
+    width: fit-content;
+  }
+
+  .pbsection3-2 h4,
+  .bbsection3-2 h4 {
+    width: fit-content;
+    margin: 10px 15px;
+  }
+
+  .pbsection3-2-flex,
+  .bbsection3-2-flex {
+    gap: 0;
+    display: flex;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+
+  .pbsection3-2-flex::-webkit-scrollbar {
+    display: none;
+  }
+
+  .bbsection3-2-container {
+    display: flex;
+    overflow-x: auto;
+    gap: 20px;
+    scroll-behavior: smooth;
+
+    /* Optional: hide scrollbar */
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+}
+
+.bbsection3-2-container::-webkit-scrollbar {
+    display: none;
+}
+
+.bbsection3-2-grid-1,
+.bbsection3-2-grid-2,
+.bbsection3-2-grid-3 {
+    flex: 0 0 320px; /* Width of each card */
+}
+
+  .pbsection3-2-flex-1,
+  .pbsection3-2-flex-2,
+  .pbsection3-2-flex-3 {
+    width: 250px;
+    margin: 10px 15px;
+    padding-top: 10px;
+    flex: 0 0 320px;
+  }
+
+  .pbsection3-2-flex-div-ul {
+    height: fit-content;
+  }
+
+  .pbsection3-2-flex-a,
+  .bbsection3-2-grid-a {
+    width: fit-content;
+    padding: 0;
+    height: fit-content;
+  }
+
+  .pbsection3-2-flex-a a,
+  .bbsection3-2-grid-a a {
+    width: 250px;
+    margin-left: 0;
+  }
+
+  .bbsection3-2-grid-div2{
+    font-weight: 400;
+    font-size: 14px;
+  }
+
+  .pb-footer-hide {
+    display: none;
+  }
+
+  .new-footer-mobile {
+    height: fit-content;
+    padding: 80px 15px 100px 15px;
+  }
+
+  .accordion-item {
+    border: none;
+  }
+
+  .accordion-header {
+    border-bottom: 1px solid #e5e8eb;
+  }
+
+  .accordion-button {
+    background: white;
+    color: #222;
+    font-weight: 600;
+    font-size: 14px;
+    padding: 10px 0;
+  }
+
+  .accordion-button:not(.collapsed) {
+    background: white;
+    color: #222;
+    box-shadow: none;
+  }
+
+  .accordion-button:focus {
+    box-shadow: none;
+  }
+
+  .accordion-body {
+    padding-left: 0;
+    background-color: #b7bbbf97;
+    padding: 30px 0;
+  }
+
+  .accordion-body a {
+    display: block;
+    margin-top: -17px;
+    padding: 0 15px;
+    color: #555;
+    font-size: 12px;
+    height: 40px;
+    gap: 2px;
+    text-decoration: none;
+  }
+
+  /*Business Banking*/
+
+
+
+
+
+
+
+
+
+  /*iBank */
+
+  .scam-section-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 5px;
+    padding: 0 20px;
+    width: 290px;
+    height: fit-content;
+    justify-items: flex-start;
+  }
+
+  .scam-section-grid2 {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    font-size: 10px;
+    height: fit-content;
+    margin-top: -35px;
+  }
+
+  .scam-section-flex-img {
+    width: 250px;
+    margin: 0 20px;
+    display: flex;
+    height: fit-content;
+    position: relative;
+    background: linear-gradient(to bottom, #4ca600, #005500);
+  }
+
+  .scam-section-flex-img a {
+    display: inline-flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    text-decoration: none;
+    width: 270px;
+    height: 80px;
+    border-radius: 10px;
+  }
+
+  .scam-section-flex-img a p {
+    width: 120px;
+    font-size: 20px;
+    text-align: left;
+    margin-top: 15px;
+    margin-left: 5px;
+  }
+
+  .scam-section-flex-img a img {
+    position: absolute;
+    height: 60px;
+    width: 60px;
+    right: 0;
+    top: 8px;
+  }
+
+  .scam-section-flex-img a {
+    display: block;
+  }
+
+  .scam-section-flex {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 30px;
+    width: 100%;
+  }
+
+  .scam-section-flex-middle {
+    display: grid;
+    gap: 20px;
+    width: 250px;
+    margin: 0 20px;
+  }
+
+  .scam-section-flex-3rd-pi {
+    display: grid;
+    width: 250px;
+    margin-left: 0;
+  }
+
+  .scam-section-flex-middle-div {
+    width: 250px;
+    position: relative;
+  }
+
+  .scam-section-flex-middle-nums {
+    position: absolute;
+    right: 22px;
+    top: 20px;
+    transform: translate(50%, -50%);
+    background-color: #474541;
+    border: 3px solid #b5b5b5;
+    border-radius: 50%;
+    padding: 2px 8px;
+    height: fit-content;
+    width: fit-content;
+    font-size: 12px;
+    color: white;
+    font-weight: 700;
+  }
+
+  .scam-section-flex-middle-div p {
+    width: 110px;
+    font-size: 10px;
+  }
+
+  .scam-section-flex-middle-div img {
+    width: 60px;
+    height: 50px;
+  }
+
+  .scam-section-flex-middle-div-icon {
+    width: 60px;
+    height: 50px;
+  }
+
+  .scam-section-flex-3rd-content {
+    display: grid;
+    justify-items: start;
+    align-items: flex-start;
+    background: linear-gradient(to bottom,
+        #f5f5f5 0%,
+        #eeeeee4a 60%,
+        #dddddd60 100%);
+    outline: 1px solid #ececec;
+    box-shadow: 0 4px 12px #ececec(0, 0, 0, 0.15);
+    border-radius: 10px;
+    font-size: 12px;
+    width: 250px;
+    margin: 15px 0;
+  }
+
+  .scam-section-flex-3rd-content h3 {
+    color: #D94F00;
+    font-weight: 700;
+  }
+
+  .scam-section-flex-3rd-content p {
+    color: #666666;
+    font-weight: 300;
+    margin: 10px 0;
+  }
+
+  .scam-footer-hidden {
+    justify-self: center;
+    padding: 0 20px;
+    width: 290px;
+    display: grid;
+  }
+
+  .scam-footer-span {
+    display: grid;
+    text-align: right;
+    background-color: white;
+    color: #666666;
+  }
+
+  .scam-footer {
+    display: none;
+  }
+
+  .scam-footer-p {
+    text-align: right;
+    background-color: #D94F00;
+    color: white;
+    padding-left: 60px;
+  }
+
+  .scam-footer-p a {
+    font-size: 8px;
+    text-decoration: none;
+    color: white;
+  }
+
+  .scam-footer-span-last,
+  .scam-footer-span-last a {
+    text-align: right;
+    text-decoration: none;
+    font-size: 8px;
+    background-color: white;
+    color: #666666;
+  }
+
 
 
 }
