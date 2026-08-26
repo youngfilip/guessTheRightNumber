@@ -1,0 +1,189 @@
+:root {
+  color-scheme: dark;
+  --background: #101827;
+  --background-deep: #0a111e;
+  --surface: rgba(255, 255, 255, 0.1);
+  --surface-border: rgba(255, 255, 255, 0.2);
+  --text: #f4f7fb;
+  --muted: #b8c5d8;
+  --accent: #ffb86b;
+  --accent-deep: #e9853f;
+  --line: rgba(217, 231, 247, 0.13);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  padding: 56px 24px 72px;
+  color: var(--text);
+  font-family: "Trebuchet MS", "Segoe UI", sans-serif;
+  background:
+    radial-gradient(circle at 12% 8%, rgba(58, 139, 151, 0.3), transparent 28%),
+    radial-gradient(circle at 88% 88%, rgba(94, 74, 155, 0.28), transparent 32%),
+    linear-gradient(135deg, var(--background), var(--background-deep));
+}
+
+body::before {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  content: "";
+  opacity: 0.18;
+  background-image: linear-gradient(var(--line) 1px, transparent 1px),
+    linear-gradient(90deg, var(--line) 1px, transparent 1px);
+  background-size: 42px 42px;
+  mask-image: linear-gradient(to bottom, black, transparent 80%);
+}
+
+body>p,
+body>h5,
+#result {
+  width: min(1180px, 100%);
+  margin-right: auto;
+  margin-left: auto;
+}
+
+body>p {
+  margin-top: 0;
+  margin-bottom: 10px;
+  color: var(--accent);
+  font-size: 0.78rem;
+  font-weight: bold;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+body>h5 {
+  margin-top: 0;
+  margin-bottom: 30px;
+  font-family: Georgia, serif;
+  font-size: clamp(2rem, 5vw, 3.7rem);
+  font-weight: normal;
+  letter-spacing: 0;
+}
+
+.controls {
+  display: flex;
+  width: min(1180px, 100%);
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin: 0 auto 44px;
+}
+
+label {
+  display: inline-flex;
+  width: auto !important;
+  align-items: center;
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.9rem;
+  font-weight: bold;
+}
+
+input {
+  width: 190px;
+  margin-left: 8px;
+  padding: 12px 14px;
+  border: 1px solid var(--surface-border);
+  border-radius: 8px;
+  outline: none;
+  color: var(--text);
+  font: inherit;
+  background: rgba(5, 12, 24, 0.48);
+}
+
+input::placeholder {
+  color: #8291a7;
+}
+
+input:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgba(255, 184, 107, 0.16);
+}
+
+button {
+  display: inline-block;
+  width: auto !important;
+  margin: 0;
+  padding: 13px 24px;
+  border: 0;
+  border-radius: 8px;
+  color: #24170d;
+  font: inherit;
+  font-weight: bold;
+  background: linear-gradient(135deg, var(--accent), var(--accent-deep));
+  box-shadow: 0 8px 20px rgba(233, 133, 63, 0.23);
+  cursor: pointer;
+}
+
+#result {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+  align-items: flex-start;
+}
+
+.table-card {
+  flex: 1 1 205px;
+  max-width: 245px;
+  min-height: 250px;
+  padding: 22px 21px;
+  overflow: hidden;
+  border: 1px solid var(--surface-border);
+  border-radius: 12px;
+  color: #e7eef8;
+  line-height: 1.75;
+  background: var(--surface);
+  box-shadow: 0 16px 32px rgba(0, 0, 0, 0.24), inset 0 1px 0 rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(14px);
+}
+
+.table-card h3 {
+  margin: 0 -21px 15px;
+  padding: 0 21px 14px;
+  border-bottom: 1px solid var(--surface-border);
+  color: var(--accent);
+  font-family: Georgia, serif;
+  font-size: 1.25rem;
+  font-weight: normal;
+}
+
+@media (max-width: 560px) {
+  body {
+    padding: 36px 16px 48px;
+  }
+
+  .controls {
+    align-items: stretch;
+    flex-direction: column;
+    gap: 14px;
+    margin-bottom: 44px;
+  }
+
+  label {
+    display: flex;
+    width: 100% !important;
+    align-items: center;
+  }
+
+  input {
+    flex: 1;
+    min-width: 0;
+  }
+
+  button {
+    width: 100% !important;
+  }
+
+  .table-card {
+    flex-basis: 100%;
+    max-width: none;
+  }
+}
